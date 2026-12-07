@@ -392,7 +392,7 @@ Example response:
   "trace_id": "tr_..."
 }
 ```
-
+<!-- 
 ## 10. Build plan
 
 ## Milestone 1 — Skeleton and reproducible data (Week 1)
@@ -627,3 +627,4 @@ Be ready to explain the project in this order:
 7. **Evidence:** show the benchmark table, failure examples, tests, and honest limitations.
 
 That narrative is more convincing than a long feature list because it demonstrates engineering judgment.
+-->
